@@ -1,0 +1,25 @@
+.footer-container {
+  padding: 3rem 2rem;
+  text-align: center;
+  background-color: #e9e7e3; /* Un tono ligeramente más oscuro */
+}
+
+.footer-socials {
+  margin-bottom: 1rem;
+}
+
+.footer-socials a {
+  font-size: 1.8rem;
+  color: var(--color-text);
+  margin: 0 0.75rem;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: var(--color-accent);
+}
+
+.footer-container p {
+  font-size: 0.9rem;
+  color: var(--color-light-gray);
+}
